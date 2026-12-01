@@ -262,6 +262,32 @@ nav.navbar h1 {
 .roadmap-milestone li + li {
   margin-top: 0.35rem;
 }
+.roadmap-philosophy-table th,
+.roadmap-philosophy-table td {
+  min-width: 14rem;
+  padding: 1rem;
+  vertical-align: top;
+}
+.roadmap-philosophy-table thead th {
+  background: #f8f9fa;
+  white-space: nowrap;
+}
+.roadmap-philosophy-table tbody th {
+  font-weight: 600;
+}
+.roadmap-practices-list {
+  padding-left: 0;
+  margin-bottom: 0;
+  list-style: none;
+  color: #495057;
+  font-size: 0.9rem;
+}
+.roadmap-practices-list li + li {
+  margin-top: 0.65rem;
+}
+.roadmap-practices-list strong {
+  color: #212529;
+}
 .roadmap-principle {
   display: flex;
   align-items: flex-start;
